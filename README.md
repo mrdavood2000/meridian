@@ -1,16 +1,17 @@
 # Meridian
 
-A self-auditing view of how Amsterdam moves and breathes.
+The aim: a self-auditing view of how Amsterdam moves and breathes. Four of its twenty planned build days are done.
 
-Live Amsterdam / Netherlands open-data feeds — public transport, road traffic, air quality, civic
+The design: live Amsterdam / Netherlands open-data feeds — public transport, road traffic, air quality, civic
 reports — landed immutably, conformed onto one event-time clock (UTC) and one spatial grid (H3
 hexagons), modelled bitemporally so the system can answer both "what did we believe on the day?"
 and "what do we now know was true?", served as tested tables, and checked continuously by a
-monitoring layer built to catch the failures pipelines actually die of: the silent ones.
+monitoring layer built to catch the failures pipelines actually die of: the silent ones. What exists
+today is in the table below.
 
 ## Status
 
-Being built in the open, one day at a time — each day is one pull request, with a short design note in [`docs/design/`](docs/design/) for every decision that wasn't obvious.
+Being built in the open, one day at a time — each day is one pull request, with a short design note in [`docs/design/`](docs/design/) for every decision that wasn't obvious. I continue it as time allows.
 
 | Day | What landed |
 |---|---|
